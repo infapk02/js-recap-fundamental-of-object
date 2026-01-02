@@ -57,4 +57,5 @@ The main goal of this practice is to understand how JavaScript objects work and 
 
 ## 🚀 Author
 
-Infa Ahmed
+Infa Pramanik
+
